@@ -1,0 +1,21 @@
+#calciyash{
+    border: 1px solid rgb(47, 46, 44);
+    border-radius: 5px;
+    width: 200px;
+}
+#display{
+    margin: 10px;
+    width: 85%;
+    font-size: 25px;
+}
+.buttoncontainer{
+    display: flex;
+
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.button{
+    width: 40px;
+    height: 40px;
+    margin: 3px;
+}
